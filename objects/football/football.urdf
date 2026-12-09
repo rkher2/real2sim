@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<robot name="football">
+  <link name="football">
+    <inertial>
+      <origin xyz="-0.000834199 -0.000880304 0.00129048" rpy="0 0 0"/>
+      <mass value="0.454"/>
+      <inertia ixx="0.00200798" ixy="5.09131e-05" ixz="1.80917e-05"
+               iyy="0.00334101" iyz="2.18308e-05" izz="0.00330497"/>
+    </inertial>
+    <visual>
+      <geometry><mesh filename="meshes/football_visual.obj"/></geometry>
+    </visual>
+    <collision name="col0">
+      <geometry><mesh filename="meshes/football_col0.obj"/></geometry>
+    </collision>
+    <collision name="col1">
+      <geometry><mesh filename="meshes/football_col1.obj"/></geometry>
+    </collision>
+  </link>
+</robot>

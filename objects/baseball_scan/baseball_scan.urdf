@@ -1,0 +1,98 @@
+<?xml version="1.0"?>
+<robot name="baseball_scan">
+  <link name="baseball_scan">
+    <inertial>
+      <origin xyz="0.000216684 2.49974e-05 -0.000921381" rpy="0 0 0"/>
+      <mass value="0.1455"/>
+      <inertia ixx="7.95117e-05" ixy="-1.03009e-07" ixz="-1.3927e-07"
+               iyy="7.93506e-05" iyz="-1.07819e-07" izz="8.30698e-05"/>
+    </inertial>
+    <visual>
+      <geometry><mesh filename="meshes/baseball_scan_visual.obj"/></geometry>
+    </visual>
+    <collision name="col0">
+      <geometry><mesh filename="meshes/baseball_scan_col0.obj"/></geometry>
+    </collision>
+    <collision name="col1">
+      <geometry><mesh filename="meshes/baseball_scan_col1.obj"/></geometry>
+    </collision>
+    <collision name="col2">
+      <geometry><mesh filename="meshes/baseball_scan_col2.obj"/></geometry>
+    </collision>
+    <collision name="col3">
+      <geometry><mesh filename="meshes/baseball_scan_col3.obj"/></geometry>
+    </collision>
+    <collision name="col4">
+      <geometry><mesh filename="meshes/baseball_scan_col4.obj"/></geometry>
+    </collision>
+    <collision name="col5">
+      <geometry><mesh filename="meshes/baseball_scan_col5.obj"/></geometry>
+    </collision>
+    <collision name="col6">
+      <geometry><mesh filename="meshes/baseball_scan_col6.obj"/></geometry>
+    </collision>
+    <collision name="col7">
+      <geometry><mesh filename="meshes/baseball_scan_col7.obj"/></geometry>
+    </collision>
+    <collision name="col8">
+      <geometry><mesh filename="meshes/baseball_scan_col8.obj"/></geometry>
+    </collision>
+    <collision name="col9">
+      <geometry><mesh filename="meshes/baseball_scan_col9.obj"/></geometry>
+    </collision>
+    <collision name="col10">
+      <geometry><mesh filename="meshes/baseball_scan_col10.obj"/></geometry>
+    </collision>
+    <collision name="col11">
+      <geometry><mesh filename="meshes/baseball_scan_col11.obj"/></geometry>
+    </collision>
+    <collision name="col12">
+      <geometry><mesh filename="meshes/baseball_scan_col12.obj"/></geometry>
+    </collision>
+    <collision name="col13">
+      <geometry><mesh filename="meshes/baseball_scan_col13.obj"/></geometry>
+    </collision>
+    <collision name="col14">
+      <geometry><mesh filename="meshes/baseball_scan_col14.obj"/></geometry>
+    </collision>
+    <collision name="col15">
+      <geometry><mesh filename="meshes/baseball_scan_col15.obj"/></geometry>
+    </collision>
+    <collision name="col16">
+      <geometry><mesh filename="meshes/baseball_scan_col16.obj"/></geometry>
+    </collision>
+    <collision name="col17">
+      <geometry><mesh filename="meshes/baseball_scan_col17.obj"/></geometry>
+    </collision>
+    <collision name="col18">
+      <geometry><mesh filename="meshes/baseball_scan_col18.obj"/></geometry>
+    </collision>
+    <collision name="col19">
+      <geometry><mesh filename="meshes/baseball_scan_col19.obj"/></geometry>
+    </collision>
+    <collision name="col20">
+      <geometry><mesh filename="meshes/baseball_scan_col20.obj"/></geometry>
+    </collision>
+    <collision name="col21">
+      <geometry><mesh filename="meshes/baseball_scan_col21.obj"/></geometry>
+    </collision>
+    <collision name="col22">
+      <geometry><mesh filename="meshes/baseball_scan_col22.obj"/></geometry>
+    </collision>
+    <collision name="col23">
+      <geometry><mesh filename="meshes/baseball_scan_col23.obj"/></geometry>
+    </collision>
+    <collision name="col24">
+      <geometry><mesh filename="meshes/baseball_scan_col24.obj"/></geometry>
+    </collision>
+    <collision name="col25">
+      <geometry><mesh filename="meshes/baseball_scan_col25.obj"/></geometry>
+    </collision>
+    <collision name="col26">
+      <geometry><mesh filename="meshes/baseball_scan_col26.obj"/></geometry>
+    </collision>
+    <collision name="col27">
+      <geometry><mesh filename="meshes/baseball_scan_col27.obj"/></geometry>
+    </collision>
+  </link>
+</robot>

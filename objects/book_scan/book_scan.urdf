@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<robot name="book_scan">
+  <link name="book_scan">
+    <inertial>
+      <origin xyz="0.001315 -0.00539468 -0.00729069" rpy="0 0 0"/>
+      <mass value="0.38"/>
+      <inertia ixx="0.000615365" ixy="1.13876e-05" ixz="2.91301e-05"
+               iyy="0.00133602" iyz="8.26395e-05" izz="0.00178453"/>
+    </inertial>
+    <visual>
+      <geometry><mesh filename="meshes/book_scan_visual.obj"/></geometry>
+    </visual>
+    <collision name="col0">
+      <geometry><mesh filename="meshes/book_scan_col0.obj"/></geometry>
+    </collision>
+    <collision name="col1">
+      <geometry><mesh filename="meshes/book_scan_col1.obj"/></geometry>
+    </collision>
+    <collision name="col2">
+      <geometry><mesh filename="meshes/book_scan_col2.obj"/></geometry>
+    </collision>
+    <collision name="col3">
+      <geometry><mesh filename="meshes/book_scan_col3.obj"/></geometry>
+    </collision>
+  </link>
+</robot>

@@ -1,0 +1,17 @@
+<mujoco model="book">
+  <asset>
+    <texture name="book_tex" type="2d" file="meshes/book_texture.png"/>
+    <material name="book_mat" texture="book_tex" specular="0.1" shininess="0.1"/>
+    <mesh name="book_visual" file="meshes/book_visual.obj"/>
+  </asset>
+  <worldbody>
+    <body name="book" pos="0 0 0.0640">
+      <freejoint name="book_free"/>
+      <inertial pos="0 0 0" mass="0.38" diaginertia="0.000601952 0.00132978 0.00188208"/>
+      <geom name="book_visual" type="mesh" mesh="book_visual" material="book_mat"
+            contype="0" conaffinity="0" group="2"/>
+      <geom name="book_collision" type="box" size="0.1015 0.0675 0.014" group="3"
+            friction="0.5 0.005 0.0001" rgba="0.2 0.6 0.9 0.3"/>
+    </body>
+  </worldbody>
+</mujoco>

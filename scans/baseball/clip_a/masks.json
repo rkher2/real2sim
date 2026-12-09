@@ -1,0 +1,546 @@
+{
+ "frames": 106,
+ "median_area_frac": 0.07980000000000001,
+ "odd_frames": [
+  "00088.jpg",
+  "00091.jpg"
+ ],
+ "border_frames": [
+  "00068.jpg",
+  "00081.jpg",
+  "00092.jpg",
+  "00093.jpg"
+ ],
+ "per_frame": [
+  {
+   "image": "00000.jpg",
+   "area_frac": 0.07224,
+   "touches_border": false
+  },
+  {
+   "image": "00001.jpg",
+   "area_frac": 0.07246,
+   "touches_border": false
+  },
+  {
+   "image": "00002.jpg",
+   "area_frac": 0.07652,
+   "touches_border": false
+  },
+  {
+   "image": "00003.jpg",
+   "area_frac": 0.07498,
+   "touches_border": false
+  },
+  {
+   "image": "00004.jpg",
+   "area_frac": 0.07618,
+   "touches_border": false
+  },
+  {
+   "image": "00005.jpg",
+   "area_frac": 0.08147,
+   "touches_border": false
+  },
+  {
+   "image": "00006.jpg",
+   "area_frac": 0.07953,
+   "touches_border": false
+  },
+  {
+   "image": "00007.jpg",
+   "area_frac": 0.0697,
+   "touches_border": false
+  },
+  {
+   "image": "00008.jpg",
+   "area_frac": 0.06439,
+   "touches_border": false
+  },
+  {
+   "image": "00009.jpg",
+   "area_frac": 0.06394,
+   "touches_border": false
+  },
+  {
+   "image": "00010.jpg",
+   "area_frac": 0.06109,
+   "touches_border": false
+  },
+  {
+   "image": "00011.jpg",
+   "area_frac": 0.06939,
+   "touches_border": false
+  },
+  {
+   "image": "00012.jpg",
+   "area_frac": 0.07641,
+   "touches_border": false
+  },
+  {
+   "image": "00013.jpg",
+   "area_frac": 0.08012,
+   "touches_border": false
+  },
+  {
+   "image": "00014.jpg",
+   "area_frac": 0.07753,
+   "touches_border": false
+  },
+  {
+   "image": "00015.jpg",
+   "area_frac": 0.07999,
+   "touches_border": false
+  },
+  {
+   "image": "00016.jpg",
+   "area_frac": 0.07851,
+   "touches_border": false
+  },
+  {
+   "image": "00017.jpg",
+   "area_frac": 0.07881,
+   "touches_border": false
+  },
+  {
+   "image": "00018.jpg",
+   "area_frac": 0.07896,
+   "touches_border": false
+  },
+  {
+   "image": "00019.jpg",
+   "area_frac": 0.07553,
+   "touches_border": false
+  },
+  {
+   "image": "00020.jpg",
+   "area_frac": 0.07316,
+   "touches_border": false
+  },
+  {
+   "image": "00021.jpg",
+   "area_frac": 0.07336,
+   "touches_border": false
+  },
+  {
+   "image": "00022.jpg",
+   "area_frac": 0.071,
+   "touches_border": false
+  },
+  {
+   "image": "00023.jpg",
+   "area_frac": 0.0703,
+   "touches_border": false
+  },
+  {
+   "image": "00024.jpg",
+   "area_frac": 0.06872,
+   "touches_border": false
+  },
+  {
+   "image": "00025.jpg",
+   "area_frac": 0.06743,
+   "touches_border": false
+  },
+  {
+   "image": "00026.jpg",
+   "area_frac": 0.0716,
+   "touches_border": false
+  },
+  {
+   "image": "00027.jpg",
+   "area_frac": 0.06986,
+   "touches_border": false
+  },
+  {
+   "image": "00028.jpg",
+   "area_frac": 0.06873,
+   "touches_border": false
+  },
+  {
+   "image": "00029.jpg",
+   "area_frac": 0.06816,
+   "touches_border": false
+  },
+  {
+   "image": "00030.jpg",
+   "area_frac": 0.06837,
+   "touches_border": false
+  },
+  {
+   "image": "00031.jpg",
+   "area_frac": 0.06717,
+   "touches_border": false
+  },
+  {
+   "image": "00032.jpg",
+   "area_frac": 0.06681,
+   "touches_border": false
+  },
+  {
+   "image": "00033.jpg",
+   "area_frac": 0.06498,
+   "touches_border": false
+  },
+  {
+   "image": "00034.jpg",
+   "area_frac": 0.06099,
+   "touches_border": false
+  },
+  {
+   "image": "00035.jpg",
+   "area_frac": 0.06081,
+   "touches_border": false
+  },
+  {
+   "image": "00036.jpg",
+   "area_frac": 0.06266,
+   "touches_border": false
+  },
+  {
+   "image": "00037.jpg",
+   "area_frac": 0.0556,
+   "touches_border": false
+  },
+  {
+   "image": "00038.jpg",
+   "area_frac": 0.0567,
+   "touches_border": false
+  },
+  {
+   "image": "00039.jpg",
+   "area_frac": 0.06018,
+   "touches_border": false
+  },
+  {
+   "image": "00040.jpg",
+   "area_frac": 0.05807,
+   "touches_border": false
+  },
+  {
+   "image": "00041.jpg",
+   "area_frac": 0.05741,
+   "touches_border": false
+  },
+  {
+   "image": "00042.jpg",
+   "area_frac": 0.05854,
+   "touches_border": false
+  },
+  {
+   "image": "00043.jpg",
+   "area_frac": 0.05979,
+   "touches_border": false
+  },
+  {
+   "image": "00044.jpg",
+   "area_frac": 0.06436,
+   "touches_border": false
+  },
+  {
+   "image": "00045.jpg",
+   "area_frac": 0.06523,
+   "touches_border": false
+  },
+  {
+   "image": "00046.jpg",
+   "area_frac": 0.06394,
+   "touches_border": false
+  },
+  {
+   "image": "00047.jpg",
+   "area_frac": 0.06449,
+   "touches_border": false
+  },
+  {
+   "image": "00048.jpg",
+   "area_frac": 0.06327,
+   "touches_border": false
+  },
+  {
+   "image": "00049.jpg",
+   "area_frac": 0.06198,
+   "touches_border": false
+  },
+  {
+   "image": "00050.jpg",
+   "area_frac": 0.06727,
+   "touches_border": false
+  },
+  {
+   "image": "00051.jpg",
+   "area_frac": 0.06993,
+   "touches_border": false
+  },
+  {
+   "image": "00052.jpg",
+   "area_frac": 0.07961,
+   "touches_border": false
+  },
+  {
+   "image": "00053.jpg",
+   "area_frac": 0.08992,
+   "touches_border": false
+  },
+  {
+   "image": "00054.jpg",
+   "area_frac": 0.07731,
+   "touches_border": false
+  },
+  {
+   "image": "00055.jpg",
+   "area_frac": 0.07889,
+   "touches_border": false
+  },
+  {
+   "image": "00056.jpg",
+   "area_frac": 0.08213,
+   "touches_border": false
+  },
+  {
+   "image": "00057.jpg",
+   "area_frac": 0.0813,
+   "touches_border": false
+  },
+  {
+   "image": "00058.jpg",
+   "area_frac": 0.09037,
+   "touches_border": false
+  },
+  {
+   "image": "00059.jpg",
+   "area_frac": 0.1048,
+   "touches_border": false
+  },
+  {
+   "image": "00060.jpg",
+   "area_frac": 0.10973,
+   "touches_border": false
+  },
+  {
+   "image": "00061.jpg",
+   "area_frac": 0.12052,
+   "touches_border": false
+  },
+  {
+   "image": "00062.jpg",
+   "area_frac": 0.13701,
+   "touches_border": false
+  },
+  {
+   "image": "00063.jpg",
+   "area_frac": 0.13098,
+   "touches_border": false
+  },
+  {
+   "image": "00064.jpg",
+   "area_frac": 0.12492,
+   "touches_border": false
+  },
+  {
+   "image": "00065.jpg",
+   "area_frac": 0.11429,
+   "touches_border": false
+  },
+  {
+   "image": "00066.jpg",
+   "area_frac": 0.11808,
+   "touches_border": false
+  },
+  {
+   "image": "00067.jpg",
+   "area_frac": 0.1288,
+   "touches_border": false
+  },
+  {
+   "image": "00068.jpg",
+   "area_frac": 0.14336,
+   "touches_border": true
+  },
+  {
+   "image": "00069.jpg",
+   "area_frac": 0.12313,
+   "touches_border": false
+  },
+  {
+   "image": "00070.jpg",
+   "area_frac": 0.11049,
+   "touches_border": false
+  },
+  {
+   "image": "00071.jpg",
+   "area_frac": 0.11449,
+   "touches_border": false
+  },
+  {
+   "image": "00072.jpg",
+   "area_frac": 0.11488,
+   "touches_border": false
+  },
+  {
+   "image": "00073.jpg",
+   "area_frac": 0.11595,
+   "touches_border": false
+  },
+  {
+   "image": "00074.jpg",
+   "area_frac": 0.1212,
+   "touches_border": false
+  },
+  {
+   "image": "00075.jpg",
+   "area_frac": 0.12197,
+   "touches_border": false
+  },
+  {
+   "image": "00076.jpg",
+   "area_frac": 0.13609,
+   "touches_border": false
+  },
+  {
+   "image": "00077.jpg",
+   "area_frac": 0.13089,
+   "touches_border": false
+  },
+  {
+   "image": "00078.jpg",
+   "area_frac": 0.13007,
+   "touches_border": false
+  },
+  {
+   "image": "00079.jpg",
+   "area_frac": 0.12954,
+   "touches_border": false
+  },
+  {
+   "image": "00080.jpg",
+   "area_frac": 0.14966,
+   "touches_border": false
+  },
+  {
+   "image": "00081.jpg",
+   "area_frac": 0.17387,
+   "touches_border": true
+  },
+  {
+   "image": "00082.jpg",
+   "area_frac": 0.16679,
+   "touches_border": false
+  },
+  {
+   "image": "00083.jpg",
+   "area_frac": 0.14642,
+   "touches_border": false
+  },
+  {
+   "image": "00084.jpg",
+   "area_frac": 0.15095,
+   "touches_border": false
+  },
+  {
+   "image": "00085.jpg",
+   "area_frac": 0.16835,
+   "touches_border": false
+  },
+  {
+   "image": "00086.jpg",
+   "area_frac": 0.17147,
+   "touches_border": false
+  },
+  {
+   "image": "00087.jpg",
+   "area_frac": 0.17508,
+   "touches_border": false
+  },
+  {
+   "image": "00088.jpg",
+   "area_frac": 0.20078,
+   "touches_border": false
+  },
+  {
+   "image": "00089.jpg",
+   "area_frac": 0.19513,
+   "touches_border": false
+  },
+  {
+   "image": "00090.jpg",
+   "area_frac": 0.19846,
+   "touches_border": false
+  },
+  {
+   "image": "00091.jpg",
+   "area_frac": 0.20135,
+   "touches_border": false
+  },
+  {
+   "image": "00092.jpg",
+   "area_frac": 0.19808,
+   "touches_border": true
+  },
+  {
+   "image": "00093.jpg",
+   "area_frac": 0.19874,
+   "touches_border": true
+  },
+  {
+   "image": "00094.jpg",
+   "area_frac": 0.12221,
+   "touches_border": false
+  },
+  {
+   "image": "00095.jpg",
+   "area_frac": 0.09999,
+   "touches_border": false
+  },
+  {
+   "image": "00110.jpg",
+   "area_frac": 0.09314,
+   "touches_border": false
+  },
+  {
+   "image": "00111.jpg",
+   "area_frac": 0.09957,
+   "touches_border": false
+  },
+  {
+   "image": "00112.jpg",
+   "area_frac": 0.10096,
+   "touches_border": false
+  },
+  {
+   "image": "00113.jpg",
+   "area_frac": 0.08995,
+   "touches_border": false
+  },
+  {
+   "image": "00114.jpg",
+   "area_frac": 0.08296,
+   "touches_border": false
+  },
+  {
+   "image": "00115.jpg",
+   "area_frac": 0.08825,
+   "touches_border": false
+  },
+  {
+   "image": "00116.jpg",
+   "area_frac": 0.09489,
+   "touches_border": false
+  },
+  {
+   "image": "00117.jpg",
+   "area_frac": 0.07853,
+   "touches_border": false
+  },
+  {
+   "image": "00118.jpg",
+   "area_frac": 0.08407,
+   "touches_border": false
+  },
+  {
+   "image": "00119.jpg",
+   "area_frac": 0.08808,
+   "touches_border": false
+  }
+ ]
+}

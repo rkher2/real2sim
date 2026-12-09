@@ -1,0 +1,23 @@
+<mujoco model="book_scan">
+  <compiler angle="radian"/>
+  <asset>
+    <mesh name="book_scan_visual" file="meshes/book_scan_visual.obj" inertia="shell"/>
+    <texture name="book_scan_tex" type="2d" file="meshes/book_scan_texture.png"/>
+    <material name="book_scan_mat" texture="book_scan_tex" specular="0.1"/>
+    <mesh name="book_scan_col0" file="meshes/book_scan_col0.obj"/>
+    <mesh name="book_scan_col1" file="meshes/book_scan_col1.obj"/>
+    <mesh name="book_scan_col2" file="meshes/book_scan_col2.obj"/>
+    <mesh name="book_scan_col3" file="meshes/book_scan_col3.obj"/>
+  </asset>
+  <worldbody>
+    <body name="book_scan" pos="0 0 0.0865">
+      <freejoint name="book_scan_free"/>
+      <inertial pos="0.001315 -0.00539468 -0.00729069" mass="0.38" fullinertia="0.000615365 0.00133602 0.00178453 1.13876e-05 2.91301e-05 8.26395e-05"/>
+      <geom name="book_scan_visual" type="mesh" mesh="book_scan_visual" contype="0" conaffinity="0" group="2" material="book_scan_mat"/>
+      <geom name="book_scan_col0" type="mesh" mesh="book_scan_col0" group="3" condim="6" friction="0.5 0.005 0.002" rgba="0.2 0.6 0.9 0.4"/>
+      <geom name="book_scan_col1" type="mesh" mesh="book_scan_col1" group="3" condim="6" friction="0.5 0.005 0.002" rgba="0.2 0.6 0.9 0.4"/>
+      <geom name="book_scan_col2" type="mesh" mesh="book_scan_col2" group="3" condim="6" friction="0.5 0.005 0.002" rgba="0.2 0.6 0.9 0.4"/>
+      <geom name="book_scan_col3" type="mesh" mesh="book_scan_col3" group="3" condim="6" friction="0.5 0.005 0.002" rgba="0.2 0.6 0.9 0.4"/>
+    </body>
+  </worldbody>
+</mujoco>

@@ -1,0 +1,82 @@
+{
+ "engine": "MuJoCo 3.17.0 (CPU, 1 thread)",
+ "envs": 25,
+ "n_spheres": 5,
+ "physics_hz": 240,
+ "control_hz": 60,
+ "cam_px": 128,
+ "physics": {
+  "box": {
+   "env_steps_per_s": 9076.554887917047,
+   "steps_per_s": 363.06219551668187,
+   "physics_hz_per_s": 1452.2487820667275,
+   "realtime_factor": 6.051036591944698,
+   "mean_contacts": 181.59833333333333
+  },
+  "hull": {
+   "env_steps_per_s": 10468.00942508004,
+   "steps_per_s": 418.7203770032016,
+   "physics_hz_per_s": 1674.8815080128063,
+   "realtime_factor": 6.97867295005336,
+   "mean_contacts": 148.17
+  },
+  "decomp": {
+   "env_steps_per_s": 7888.479641927605,
+   "steps_per_s": 315.5391856771042,
+   "physics_hz_per_s": 1262.1567427084167,
+   "realtime_factor": 5.258986427951736,
+   "mean_contacts": 162.32333333333332
+  }
+ },
+ "render": {
+  "box_plain": {
+   "frames_per_s": 11.191344996970527,
+   "camera_images_per_s": 279.78362492426317,
+   "faces": 12,
+   "tex_px": 0
+  },
+  "scan_5k_t512": {
+   "frames_per_s": 4.854307058475642,
+   "camera_images_per_s": 121.35767646189105,
+   "faces": 5000,
+   "tex_px": 512
+  },
+  "box_scantex": {
+   "frames_per_s": 11.90973836057882,
+   "camera_images_per_s": 297.7434590144705,
+   "faces": 12,
+   "tex_px": 1023
+  },
+  "scan_20k_plain": {
+   "frames_per_s": 1.7254406967710514,
+   "camera_images_per_s": 43.136017419276286,
+   "faces": 20000,
+   "tex_px": 0
+  },
+  "scan_20k_t2048": {
+   "frames_per_s": 1.5703262792143722,
+   "camera_images_per_s": 39.2581569803593,
+   "faces": 20000,
+   "tex_px": 2048
+  },
+  "scan_1k_plain": {
+   "frames_per_s": 10.030301359862245,
+   "camera_images_per_s": 250.75753399655613,
+   "faces": 1000,
+   "tex_px": 0
+  },
+  "scan_full": {
+   "frames_per_s": 0.23659257629540886,
+   "camera_images_per_s": 5.914814407385221,
+   "faces": 151920,
+   "tex_px": 8192
+  },
+  "scan_1k_t128": {
+   "frames_per_s": 8.991736240120895,
+   "camera_images_per_s": 224.79340600302237,
+   "faces": 1000,
+   "tex_px": 128
+  }
+ },
+ "gl": "software (no GPU in the build machine: Mesa/EGL CPU rasteriser) - relative trend only"
+}

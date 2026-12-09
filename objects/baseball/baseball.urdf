@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<robot name="baseball">
+  <link name="baseball">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="0.1453"/>
+      <inertia ixx="7.9103e-05" ixy="0" ixz="0" iyy="7.9103e-05" iyz="0" izz="7.9103e-05"/>
+    </inertial>
+    <visual>
+      <geometry><mesh filename="meshes/baseball_visual.obj"/></geometry>
+    </visual>
+    <!-- URDF has no capsules, so the seam ridge is MuJoCo-only; this is the smooth sphere -->
+    <collision>
+      <geometry><sphere radius="0.0368921"/></geometry>
+    </collision>
+  </link>
+</robot>

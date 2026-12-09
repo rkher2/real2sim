@@ -1,0 +1,56 @@
+{
+ "frames": 145,
+ "models": {
+  "0": {
+   "registered": 3,
+   "points": 281,
+   "reproj_px": 0.736
+  },
+  "1": {
+   "registered": 10,
+   "points": 497,
+   "reproj_px": 1.024
+  },
+  "2": {
+   "registered": 140,
+   "points": 5596,
+   "reproj_px": 0.64
+  }
+ },
+ "best_model": 2,
+ "registered_pct": 96.6,
+ "unregistered_ranges": [
+  [
+   78,
+   78
+  ],
+  [
+   107,
+   107
+  ],
+  [
+   126,
+   126
+  ],
+  [
+   139,
+   139
+  ],
+  [
+   140,
+   140
+  ]
+ ],
+ "camera": "Camera(camera_id=1, model=OPENCV, width=1080, height=1920, params=[1685.4217362251877, 1684.4326049910001, 540, 960, 0.17119442059154594, -0.43079525511171268, -0.00082230795303650354, -7.8061105847168998e-05] (fx, fy, cx, cy, k1, k2, p1, p2))",
+ "time": {
+  "features_s": 15,
+  "matching_s": 476,
+  "mapping_s": 33,
+  "total_s": 526
+ },
+ "checks": {
+  "one_model": false,
+  "reg_ge_95": true,
+  "reproj_lt_1_5": true
+ }
+}

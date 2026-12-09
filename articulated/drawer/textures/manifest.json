@@ -1,0 +1,48 @@
+{
+ "laminate_front": {
+  "photo": "IMG_7263.jpg",
+  "crop_px": [
+   2200,
+   1450,
+   2950,
+   2380
+  ],
+  "size_m": [
+   0.137,
+   0.17
+  ],
+  "mean_rgb": [
+   0.821,
+   0.73,
+   0.59
+  ],
+  "files": {
+   "2048": "laminate_front_2048.png",
+   "512": "laminate_front_512.png",
+   "128": "laminate_front_128.png"
+  }
+ },
+ "maple": {
+  "photo": "IMG_7261.jpg",
+  "crop_px": [
+   700,
+   2560,
+   3150,
+   3640
+  ],
+  "size_m": [
+   0.44,
+   0.195
+  ],
+  "mean_rgb": [
+   0.87,
+   0.704,
+   0.461
+  ],
+  "files": {
+   "2048": "maple_2048.png",
+   "512": "maple_512.png",
+   "128": "maple_128.png"
+  }
+ }
+}

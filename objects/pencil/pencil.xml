@@ -1,0 +1,17 @@
+<mujoco model="pencil">
+  <compiler angle="radian"/>
+  <asset>
+    <mesh name="pencil_visual" file="meshes/pencil_visual.obj" inertia="shell"/>
+    <texture name="pencil_tex" type="2d" file="meshes/pencil_texture.png"/>
+    <material name="pencil_mat" texture="pencil_tex" specular="0.1"/>
+    <mesh name="pencil_col0" file="meshes/pencil_col0.obj"/>
+  </asset>
+  <worldbody>
+    <body name="pencil" pos="0 0 0.0533">
+      <freejoint name="pencil_free"/>
+      <inertial pos="-0.000807472 -0.000400239 -0.000479428" mass="0.006" fullinertia="3.47659e-08 1.36706e-05 1.36734e-05 -1.77107e-08 3.44339e-08 1.1256e-09"/>
+      <geom name="pencil_visual" type="mesh" mesh="pencil_visual" contype="0" conaffinity="0" group="2" material="pencil_mat"/>
+      <geom name="pencil_col0" type="mesh" mesh="pencil_col0" group="3" condim="6" friction="0.8 0.005 0.002" rgba="0.2 0.6 0.9 0.4"/>
+    </body>
+  </worldbody>
+</mujoco>

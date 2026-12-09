@@ -1,0 +1,160 @@
+{
+ "object": "book_scan",
+ "source": "/home/claude/handoff/gigatrap_real2sim/objects/book_scan",
+ "collision": {
+  "box": {
+   "type": "box",
+   "extents": [
+    0.07220199117622611,
+    0.14156625226874797,
+    0.20698675566002725
+   ],
+   "transform": [
+    [
+     0.03943916467856521,
+     0.0111399851108523,
+     0.9991598736044133,
+     -0.0008691684862632045
+    ],
+    [
+     0.2911022202132555,
+     -0.9566916004787616,
+     -0.0008239904724212673,
+     0.0011710519828959942
+    ],
+    [
+     0.955878679371169,
+     0.2908901550501758,
+     -0.0409739919767937,
+     -0.018052504269834086
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  "hull": {
+   "type": "mesh",
+   "files": [
+    "col_hull.obj"
+   ],
+   "vertices": 64
+  },
+  "decomp": {
+   "type": "mesh",
+   "files": [
+    "col_decomp0.obj",
+    "col_decomp1.obj",
+    "col_decomp2.obj",
+    "col_decomp3.obj"
+   ],
+   "vertices": 700
+  }
+ },
+ "visual": {
+  "box_plain": {
+   "file": "vis_box_plain.obj",
+   "faces": 12,
+   "texture": null,
+   "bytes": 925
+  },
+  "box_scantex": {
+   "file": "vis_box_scantex.obj",
+   "faces": 12,
+   "texture": "tex_box_scan.png",
+   "tex_px": 1023,
+   "bytes": 706369
+  },
+  "scan_full": {
+   "file": "vis_scan_full.obj",
+   "faces": 151920,
+   "texture": "tex_full.png",
+   "tex_px": 8192,
+   "bytes": 34871210
+  },
+  "scan_20k_plain": {
+   "file": "vis_scan_20k_plain.obj",
+   "faces": 20000,
+   "texture": null,
+   "bytes": 670642
+  },
+  "scan_20k_t2048": {
+   "file": "vis_scan_20k_t2048.obj",
+   "faces": 20000,
+   "texture": "tex_scan_20k_2048.png",
+   "tex_px": 2048,
+   "bytes": 4489329
+  },
+  "scan_20k_t512": {
+   "file": "vis_scan_20k_t512.obj",
+   "faces": 20000,
+   "texture": "tex_scan_20k_512.png",
+   "tex_px": 512,
+   "bytes": 1642944
+  },
+  "scan_20k_t128": {
+   "file": "vis_scan_20k_t128.obj",
+   "faces": 20000,
+   "texture": "tex_scan_20k_128.png",
+   "tex_px": 128,
+   "bytes": 1295577
+  },
+  "scan_5k_plain": {
+   "file": "vis_scan_5k_plain.obj",
+   "faces": 5000,
+   "texture": null,
+   "bytes": 162725
+  },
+  "scan_5k_t2048": {
+   "file": "vis_scan_5k_t2048.obj",
+   "faces": 5000,
+   "texture": "tex_scan_5k_2048.png",
+   "tex_px": 2048,
+   "bytes": 3330386
+  },
+  "scan_5k_t512": {
+   "file": "vis_scan_5k_t512.obj",
+   "faces": 5000,
+   "texture": "tex_scan_5k_512.png",
+   "tex_px": 512,
+   "bytes": 642058
+  },
+  "scan_5k_t128": {
+   "file": "vis_scan_5k_t128.obj",
+   "faces": 5000,
+   "texture": "tex_scan_5k_128.png",
+   "tex_px": 128,
+   "bytes": 333134
+  },
+  "scan_1k_plain": {
+   "file": "vis_scan_1k_plain.obj",
+   "faces": 1000,
+   "texture": null,
+   "bytes": 30267
+  },
+  "scan_1k_t2048": {
+   "file": "vis_scan_1k_t2048.obj",
+   "faces": 1000,
+   "texture": "tex_scan_1k_2048.png",
+   "tex_px": 2048,
+   "bytes": 3064625
+  },
+  "scan_1k_t512": {
+   "file": "vis_scan_1k_t512.obj",
+   "faces": 1000,
+   "texture": "tex_scan_1k_512.png",
+   "tex_px": 512,
+   "bytes": 387717
+  },
+  "scan_1k_t128": {
+   "file": "vis_scan_1k_t128.obj",
+   "faces": 1000,
+   "texture": "tex_scan_1k_128.png",
+   "tex_px": 128,
+   "bytes": 89349
+  }
+ }
+}

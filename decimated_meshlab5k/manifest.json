@@ -1,0 +1,51 @@
+{
+ "tool": "pymeshlab 2023.12.post3",
+ "filter": "meshing_decimation_quadric_edge_collapse_with_texture",
+ "target_faces": 5000,
+ "objects": {
+  "book_scan": {
+   "source": "objects/book_scan/meshes/book_scan_visual.obj",
+   "faces_before": 151920,
+   "faces_after": 5000,
+   "texture": "objects/book_scan/meshes/book_scan_texture.png",
+   "visual": "decimated_meshlab5k/book_scan/visual.obj",
+   "hausdorff_max_mm": 1.963,
+   "hausdorff_mean_mm": 0.086,
+   "hausdorff_rms_mm": 0.148,
+   "bbox_diag_mm": 261.9
+  },
+  "football": {
+   "source": "objects/football/meshes/football_visual.obj",
+   "faces_before": 522908,
+   "faces_after": 5000,
+   "texture": "objects/football/meshes/football_texture.png",
+   "visual": "decimated_meshlab5k/football/visual.obj",
+   "hausdorff_max_mm": 2.242,
+   "hausdorff_mean_mm": 0.193,
+   "hausdorff_rms_mm": 0.292,
+   "bbox_diag_mm": 358.6
+  },
+  "pencil": {
+   "source": "objects/pencil/meshes/pencil_visual.obj",
+   "faces_before": 23040,
+   "faces_after": 5000,
+   "texture": "objects/pencil/meshes/pencil_texture.png",
+   "visual": "decimated_meshlab5k/pencil/visual.obj",
+   "hausdorff_max_mm": 1.094,
+   "hausdorff_mean_mm": 0.046,
+   "hausdorff_rms_mm": 0.083,
+   "bbox_diag_mm": 171.2
+  },
+  "joycon_v3": {
+   "source": "objects/joycon_v3/meshes/joycon_visual.obj",
+   "faces_before": 60000,
+   "faces_after": 5000,
+   "texture": "objects/joycon_v3/meshes/joycon_texture.png",
+   "visual": "decimated_meshlab5k/joycon_v3/visual.obj",
+   "hausdorff_max_mm": 0.29,
+   "hausdorff_mean_mm": 0.012,
+   "hausdorff_rms_mm": 0.026,
+   "bbox_diag_mm": 109.1
+  }
+ }
+}

@@ -1,0 +1,23 @@
+<mujoco model="joycon">
+  <compiler angle="radian"/>
+  <asset>
+    <mesh name="joycon_visual" file="meshes/joycon_visual.obj" inertia="shell"/>
+    <texture name="joycon_tex" type="2d" file="meshes/joycon_texture.png"/>
+    <material name="joycon_mat" texture="joycon_tex" specular="0.1"/>
+    <mesh name="joycon_col0" file="meshes/joycon_col0.obj"/>
+    <mesh name="joycon_col1" file="meshes/joycon_col1.obj"/>
+    <mesh name="joycon_col2" file="meshes/joycon_col2.obj"/>
+    <mesh name="joycon_col3" file="meshes/joycon_col3.obj"/>
+  </asset>
+  <worldbody>
+    <body name="joycon" pos="0 0 0.0599">
+      <freejoint name="joycon_free"/>
+      <inertial pos="-0.00046208 0.000237992 -0.00285596" mass="0.049" fullinertia="5.34635e-06 3.80424e-05 4.17348e-05 -6.47352e-07 1.18697e-07 5.58208e-08"/>
+      <geom name="joycon_visual" type="mesh" mesh="joycon_visual" contype="0" conaffinity="0" group="2" material="joycon_mat"/>
+      <geom name="joycon_col0" type="mesh" mesh="joycon_col0" group="3" condim="6" friction="0.8 0.005 0.002" rgba="0.2 0.6 0.9 0.4"/>
+      <geom name="joycon_col1" type="mesh" mesh="joycon_col1" group="3" condim="6" friction="0.8 0.005 0.002" rgba="0.2 0.6 0.9 0.4"/>
+      <geom name="joycon_col2" type="mesh" mesh="joycon_col2" group="3" condim="6" friction="0.8 0.005 0.002" rgba="0.2 0.6 0.9 0.4"/>
+      <geom name="joycon_col3" type="mesh" mesh="joycon_col3" group="3" condim="6" friction="0.8 0.005 0.002" rgba="0.2 0.6 0.9 0.4"/>
+    </body>
+  </worldbody>
+</mujoco>

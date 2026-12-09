@@ -1,0 +1,71 @@
+<mujoco model="baseball_scan">
+  <compiler angle="radian"/>
+  <asset>
+    <mesh name="baseball_scan_visual" file="meshes/baseball_scan_visual.obj" inertia="shell"/>
+    <texture name="baseball_scan_tex" type="2d" file="meshes/baseball_scan_texture.png"/>
+    <material name="baseball_scan_mat" texture="baseball_scan_tex" specular="0.1"/>
+    <mesh name="baseball_scan_col0" file="meshes/baseball_scan_col0.obj"/>
+    <mesh name="baseball_scan_col1" file="meshes/baseball_scan_col1.obj"/>
+    <mesh name="baseball_scan_col2" file="meshes/baseball_scan_col2.obj"/>
+    <mesh name="baseball_scan_col3" file="meshes/baseball_scan_col3.obj"/>
+    <mesh name="baseball_scan_col4" file="meshes/baseball_scan_col4.obj"/>
+    <mesh name="baseball_scan_col5" file="meshes/baseball_scan_col5.obj"/>
+    <mesh name="baseball_scan_col6" file="meshes/baseball_scan_col6.obj"/>
+    <mesh name="baseball_scan_col7" file="meshes/baseball_scan_col7.obj"/>
+    <mesh name="baseball_scan_col8" file="meshes/baseball_scan_col8.obj"/>
+    <mesh name="baseball_scan_col9" file="meshes/baseball_scan_col9.obj"/>
+    <mesh name="baseball_scan_col10" file="meshes/baseball_scan_col10.obj"/>
+    <mesh name="baseball_scan_col11" file="meshes/baseball_scan_col11.obj"/>
+    <mesh name="baseball_scan_col12" file="meshes/baseball_scan_col12.obj"/>
+    <mesh name="baseball_scan_col13" file="meshes/baseball_scan_col13.obj"/>
+    <mesh name="baseball_scan_col14" file="meshes/baseball_scan_col14.obj"/>
+    <mesh name="baseball_scan_col15" file="meshes/baseball_scan_col15.obj"/>
+    <mesh name="baseball_scan_col16" file="meshes/baseball_scan_col16.obj"/>
+    <mesh name="baseball_scan_col17" file="meshes/baseball_scan_col17.obj"/>
+    <mesh name="baseball_scan_col18" file="meshes/baseball_scan_col18.obj"/>
+    <mesh name="baseball_scan_col19" file="meshes/baseball_scan_col19.obj"/>
+    <mesh name="baseball_scan_col20" file="meshes/baseball_scan_col20.obj"/>
+    <mesh name="baseball_scan_col21" file="meshes/baseball_scan_col21.obj"/>
+    <mesh name="baseball_scan_col22" file="meshes/baseball_scan_col22.obj"/>
+    <mesh name="baseball_scan_col23" file="meshes/baseball_scan_col23.obj"/>
+    <mesh name="baseball_scan_col24" file="meshes/baseball_scan_col24.obj"/>
+    <mesh name="baseball_scan_col25" file="meshes/baseball_scan_col25.obj"/>
+    <mesh name="baseball_scan_col26" file="meshes/baseball_scan_col26.obj"/>
+    <mesh name="baseball_scan_col27" file="meshes/baseball_scan_col27.obj"/>
+  </asset>
+  <worldbody>
+    <body name="baseball_scan" pos="0 0 0.0855">
+      <freejoint name="baseball_scan_free"/>
+      <inertial pos="0.000216684 2.49974e-05 -0.000921381" mass="0.1455" fullinertia="7.95117e-05 7.93506e-05 8.30698e-05 -1.03009e-07 -1.3927e-07 -1.07819e-07"/>
+      <geom name="baseball_scan_visual" type="mesh" mesh="baseball_scan_visual" contype="0" conaffinity="0" group="2" material="baseball_scan_mat"/>
+      <geom name="baseball_scan_col0" type="mesh" mesh="baseball_scan_col0" group="3" condim="6" friction="0.8 0.005 0.002" rgba="0.2 0.6 0.9 0.4"/>
+      <geom name="baseball_scan_col1" type="mesh" mesh="baseball_scan_col1" group="3" condim="6" friction="0.8 0.005 0.002" rgba="0.2 0.6 0.9 0.4"/>
+      <geom name="baseball_scan_col2" type="mesh" mesh="baseball_scan_col2" group="3" condim="6" friction="0.8 0.005 0.002" rgba="0.2 0.6 0.9 0.4"/>
+      <geom name="baseball_scan_col3" type="mesh" mesh="baseball_scan_col3" group="3" condim="6" friction="0.8 0.005 0.002" rgba="0.2 0.6 0.9 0.4"/>
+      <geom name="baseball_scan_col4" type="mesh" mesh="baseball_scan_col4" group="3" condim="6" friction="0.8 0.005 0.002" rgba="0.2 0.6 0.9 0.4"/>
+      <geom name="baseball_scan_col5" type="mesh" mesh="baseball_scan_col5" group="3" condim="6" friction="0.8 0.005 0.002" rgba="0.2 0.6 0.9 0.4"/>
+      <geom name="baseball_scan_col6" type="mesh" mesh="baseball_scan_col6" group="3" condim="6" friction="0.8 0.005 0.002" rgba="0.2 0.6 0.9 0.4"/>
+      <geom name="baseball_scan_col7" type="mesh" mesh="baseball_scan_col7" group="3" condim="6" friction="0.8 0.005 0.002" rgba="0.2 0.6 0.9 0.4"/>
+      <geom name="baseball_scan_col8" type="mesh" mesh="baseball_scan_col8" group="3" condim="6" friction="0.8 0.005 0.002" rgba="0.2 0.6 0.9 0.4"/>
+      <geom name="baseball_scan_col9" type="mesh" mesh="baseball_scan_col9" group="3" condim="6" friction="0.8 0.005 0.002" rgba="0.2 0.6 0.9 0.4"/>
+      <geom name="baseball_scan_col10" type="mesh" mesh="baseball_scan_col10" group="3" condim="6" friction="0.8 0.005 0.002" rgba="0.2 0.6 0.9 0.4"/>
+      <geom name="baseball_scan_col11" type="mesh" mesh="baseball_scan_col11" group="3" condim="6" friction="0.8 0.005 0.002" rgba="0.2 0.6 0.9 0.4"/>
+      <geom name="baseball_scan_col12" type="mesh" mesh="baseball_scan_col12" group="3" condim="6" friction="0.8 0.005 0.002" rgba="0.2 0.6 0.9 0.4"/>
+      <geom name="baseball_scan_col13" type="mesh" mesh="baseball_scan_col13" group="3" condim="6" friction="0.8 0.005 0.002" rgba="0.2 0.6 0.9 0.4"/>
+      <geom name="baseball_scan_col14" type="mesh" mesh="baseball_scan_col14" group="3" condim="6" friction="0.8 0.005 0.002" rgba="0.2 0.6 0.9 0.4"/>
+      <geom name="baseball_scan_col15" type="mesh" mesh="baseball_scan_col15" group="3" condim="6" friction="0.8 0.005 0.002" rgba="0.2 0.6 0.9 0.4"/>
+      <geom name="baseball_scan_col16" type="mesh" mesh="baseball_scan_col16" group="3" condim="6" friction="0.8 0.005 0.002" rgba="0.2 0.6 0.9 0.4"/>
+      <geom name="baseball_scan_col17" type="mesh" mesh="baseball_scan_col17" group="3" condim="6" friction="0.8 0.005 0.002" rgba="0.2 0.6 0.9 0.4"/>
+      <geom name="baseball_scan_col18" type="mesh" mesh="baseball_scan_col18" group="3" condim="6" friction="0.8 0.005 0.002" rgba="0.2 0.6 0.9 0.4"/>
+      <geom name="baseball_scan_col19" type="mesh" mesh="baseball_scan_col19" group="3" condim="6" friction="0.8 0.005 0.002" rgba="0.2 0.6 0.9 0.4"/>
+      <geom name="baseball_scan_col20" type="mesh" mesh="baseball_scan_col20" group="3" condim="6" friction="0.8 0.005 0.002" rgba="0.2 0.6 0.9 0.4"/>
+      <geom name="baseball_scan_col21" type="mesh" mesh="baseball_scan_col21" group="3" condim="6" friction="0.8 0.005 0.002" rgba="0.2 0.6 0.9 0.4"/>
+      <geom name="baseball_scan_col22" type="mesh" mesh="baseball_scan_col22" group="3" condim="6" friction="0.8 0.005 0.002" rgba="0.2 0.6 0.9 0.4"/>
+      <geom name="baseball_scan_col23" type="mesh" mesh="baseball_scan_col23" group="3" condim="6" friction="0.8 0.005 0.002" rgba="0.2 0.6 0.9 0.4"/>
+      <geom name="baseball_scan_col24" type="mesh" mesh="baseball_scan_col24" group="3" condim="6" friction="0.8 0.005 0.002" rgba="0.2 0.6 0.9 0.4"/>
+      <geom name="baseball_scan_col25" type="mesh" mesh="baseball_scan_col25" group="3" condim="6" friction="0.8 0.005 0.002" rgba="0.2 0.6 0.9 0.4"/>
+      <geom name="baseball_scan_col26" type="mesh" mesh="baseball_scan_col26" group="3" condim="6" friction="0.8 0.005 0.002" rgba="0.2 0.6 0.9 0.4"/>
+      <geom name="baseball_scan_col27" type="mesh" mesh="baseball_scan_col27" group="3" condim="6" friction="0.8 0.005 0.002" rgba="0.2 0.6 0.9 0.4"/>
+    </body>
+  </worldbody>
+</mujoco>

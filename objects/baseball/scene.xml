@@ -1,0 +1,17 @@
+<mujoco model="baseball_scene">
+  <include file="baseball.xml"/>
+  <option timestep="0.00025"/>
+  <visual>
+    <headlight diffuse="0.6 0.6 0.6" ambient="0.35 0.35 0.35"/>
+    <global offwidth="1920" offheight="1080"/>
+  </visual>
+  <asset>
+    <texture name="grid" type="2d" builtin="checker" rgb1="0.82 0.82 0.80" rgb2="0.72 0.72 0.70"
+             width="512" height="512"/>
+    <material name="grid" texture="grid" texrepeat="8 8"/>
+  </asset>
+  <worldbody>
+    <light pos="0.3 -0.3 1.5" dir="-0.2 0.2 -1"/>
+    <geom name="floor" type="plane" size="1 1 0.05" material="grid"/>
+  </worldbody>
+</mujoco>
