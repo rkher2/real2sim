@@ -52,3 +52,5 @@ The live page needs a GPU job (`articulated/drawer_twin/page.sbatch`); `videos.s
 - Isaac Lab 2.3 `fix_root_link` only works if the articulation root is a rigid body (put
   `PhysicsArticulationRootAPI` on the root link, not on a parent Xform).
 - Kit occasionally crashes at startup in its telemetry plugin (`std::regex_error`); rerunning works.
+- Kit's shutdown (`app.close()`) can hang after a run has finished: write results first, then `os._exit(0)`,
+  and wrap each case in `timeout` in the job script (see `slurm/drawer_smoke.sbatch`).

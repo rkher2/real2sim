@@ -33,8 +33,10 @@ sbatch pipelines/video2mesh/s12_cpu.sbatch baseball "clip_top.MOV" "clip_flipped
 sbatch pipelines/video2mesh/s3_masks.sbatch baseball a b
 sbatch pipelines/video2mesh/s4_2dgs.sbatch /oscar/scratch/$USER/scans/baseball/clip_a   # and clip_b
 sbatch pipelines/video2mesh/s56_cpu.sbatch baseball 73.8 145.5     # object, diameter mm, mass g
+sbatch pipelines/video2mesh/s6_variants.sbatch baseball            # LOD variants only (rerun)
 ```
-Every stage skips work whose output already exists, so a failed job can simply be resubmitted.
+Every stage skips work whose output already exists (and exits 0, so the next stage still runs), so a failed job can
+simply be resubmitted. `make_variants.py` needs `pymeshlab` (in `env_install.sbatch` since Dec 9).
 
 ## Baseball result (Dec 2026)
 Inputs: two handheld clips of a standard Ivy League ball on a table (top side, then turned over). No scale reference

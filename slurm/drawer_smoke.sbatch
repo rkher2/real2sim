@@ -1,6 +1,7 @@
 #!/bin/bash
-# Drawer benchmark smoke test (Isaac Lab 2.3.2): asset probe, then 16 envs x short run per asset, then one camera run
-# with saved frames.   sbatch slurm/drawer_smoke.sbatch
+# Drawer benchmark smoke test (Isaac Lab 2.3.2): 16 envs x short run per asset, then camera runs with saved frames.
+# (The asset probe that used to run first is benchmarks/articulated_probe.py -> results/articulated_probe.json.)
+#   sbatch slurm/drawer_smoke.sbatch
 #SBATCH -J drawer_smoke
 #SBATCH -p gpu
 #SBATCH --gres=gpu:1
@@ -12,18 +13,15 @@
 set -uo pipefail
 cd /oscar/scratch/rkher1/gigatrap_real2sim
 mkdir -p logs results
-. slurm/isaaclab232_env.sh
 nvidia-smi --query-gpu=name,memory.total,driver_version --format=csv
 OUT=results/drawer_smoke_${SLURM_JOB_ID}.jsonl
-echo "=== probe $(date +%T)"
-RUN benchmarks/articulated_probe.py --out results/articulated_probe.json \
-    --usd $PWD/articulated/drawer/usd/drawer_boxes.usda $PWD/articulated/drawer/usd/drawer_real_hi.usda; echo "exit=$?"
+# each case in its own shell with a timeout: a Kit hang (startup or shutdown) costs 10 min, not the whole job
+case_run() { timeout 10m bash -c ". slurm/isaaclab232_env.sh; RUN benchmarks/isaac_drawer_bench.py $* --out $OUT"; echo "exit=$?"; }
 for A in boxes real_hi real_lo sektion; do
-  echo "=== $A physics $(date +%T)"
-  RUN benchmarks/isaac_drawer_bench.py --asset $A --num-envs 16 --steps 120 --warmup 30 --out $OUT; echo "exit=$?"
+  echo "=== $A physics $(date +%T)"; case_run --asset $A --num-envs 16 --steps 120 --warmup 30
 done
-echo "=== real_hi camera + frames $(date +%T)"
-RUN benchmarks/isaac_drawer_bench.py --asset real_hi --num-envs 16 --steps 60 --warmup 30 --camera --cam-px 256 --save-frames 4 --out $OUT; echo "exit=$?"
-echo "=== sektion camera + frames $(date +%T)"
-RUN benchmarks/isaac_drawer_bench.py --asset sektion --num-envs 16 --steps 60 --warmup 30 --camera --cam-px 256 --save-frames 4 --out $OUT; echo "exit=$?"
+for A in real_hi sektion; do
+  echo "=== $A camera + frames $(date +%T)"
+  case_run --asset $A --num-envs 16 --steps 60 --warmup 30 --camera --cam-px 256 --save-frames 4
+done
 cat $OUT

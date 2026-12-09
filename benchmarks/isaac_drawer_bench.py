@@ -205,4 +205,7 @@ def main():
 
 
 if __name__ == '__main__':
-    main(); app.close()
+    main()
+    # Kit's shutdown (app.close) can hang for the whole job after the results are written (seen on Isaac Sim 5.1):
+    # results are already flushed, so leave hard.
+    import sys; sys.stdout.flush(); os._exit(0)
