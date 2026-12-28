@@ -12,12 +12,12 @@ rl/kuka_lift_objects_env_cfg.py   Lift-<Object>-Kuka-HandUMI-v0 and -Far-v0 task
 rl/build_object_usd.py            objects/<name>/<name>.urdf -> instanceable USD (textured visual, convex-hull colliders, URDF mass/inertia)
 rl/object_reset.py                reset helper for the object tasks
 oscar/*.sbatch, eval_far.sh       Apptainer + Slurm scripts: container build, object USD build, train, eval/video
-runs/<task>/<run>/                final checkpoint, eval.json, train_summary.json, params/{env,agent}.yaml, TensorBoard events
+runs/<task>/<run>/                final checkpoint, eval.json, train_summary.json, params/{env,agent}.yaml
 media/                            evaluation videos (mp4 + gif) of the policies below
 ```
 
-Only the final checkpoint of each completed run is kept. Intermediate checkpoints and aborted 1-iteration smoke runs
-were left out. `params/env.yaml` contains absolute Oscar paths from the training machine.
+Only the final checkpoint of each completed run is kept. Intermediate checkpoints, TensorBoard training curves and
+aborted 1-iteration smoke runs were left out. `params/env.yaml` contains absolute Oscar paths from the training machine.
 
 ## Results (eval.json, 2048 episodes each)
 Success = grasped and lifted. Goal-point precision is not the criterion (see the docs).

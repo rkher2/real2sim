@@ -26,7 +26,7 @@ variants/<name>/         LOD / texture / collision variants of a scanned object 
 decimated_meshlab5k/     MeshLab quadric-decimated visual meshes (5k faces) + Hausdorff error manifest
 pipelines/photogrammetry COLMAP + OpenMVS scripts per object (pencil, joycon), RUN.md in each
 pipelines/video2mesh/    video → frames → poses → SAM 2 masks → 2DGS → merged mesh (sbatch per stage)
-scans/baseball/          video2mesh reports for the baseball (registration, coverage, seam check); merge/ = merged mesh + raw .ply
+scans/baseball/          video2mesh reports for the baseball (registration, coverage, seam check); merge/ = merge report + alignment check (final mesh: objects/baseball_scan/)
 lift_policy/             KUKA lift task configs, Oscar scripts, final checkpoints, eval.json, videos
 articulated/drawer_twin/ RoboSimStudio drawer twin: builder, scene, clip replay/fit, REPORT.md
 articulated/drawer/      Isaac/PhysX drawer variants (boxes / real_hi / real_lo), photo textures, USD
