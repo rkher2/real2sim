@@ -1,0 +1,10 @@
+{
+  "task": "Lift-JoyCon-Kuka-HandUMI-Far-v0",
+  "checkpoint": "model_1499.pt",
+  "episodes": 2048,
+  "lifted": 0.9287,
+  "at_goal_5cm": 0.0732,
+  "at_goal_2cm": 0.0049,
+  "goal_dist_mean_m": 0.1202,
+  "ended_early": 0.0371
+}

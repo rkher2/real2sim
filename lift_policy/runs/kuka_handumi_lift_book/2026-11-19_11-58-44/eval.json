@@ -1,0 +1,10 @@
+{
+  "task": "Lift-Book-Kuka-HandUMI-v0",
+  "checkpoint": "model_2999.pt",
+  "episodes": 2048,
+  "lifted": 0.9409,
+  "at_goal_5cm": 0.0,
+  "at_goal_2cm": 0.0,
+  "goal_dist_mean_m": 0.3507,
+  "ended_early": 0.0
+}

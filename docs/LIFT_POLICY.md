@@ -2,7 +2,8 @@
 
 The objects in this repo are also used to train reinforcement-learning grasp-and-lift policies (KUKA arm + HandUMI
 gripper, PPO via rsl-rl) in Isaac Lab. That code lives in a separate **private** lab repository (`setup_simulation`),
-so only the setup notes are here.
+so that code is not here. What we added on top of it (object task configs, USD builder, Oscar job scripts),
+the final checkpoints, eval results and videos are in [`lift_policy/`](../lift_policy/README.md).
 
 ## Setup on Oscar
 - Container: Isaac Lab 2.3.2 (Isaac Sim 5.1), built once as an Apptainer image on scratch:

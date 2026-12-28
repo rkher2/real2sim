@@ -1,0 +1,10 @@
+{
+  "task": "Lift-Cube-Kuka-HandUMI-v0",
+  "checkpoint": "model_1499.pt",
+  "episodes": 2048,
+  "lifted": 1.0,
+  "at_goal_5cm": 0.3291,
+  "at_goal_2cm": 0.0308,
+  "goal_dist_mean_m": 0.0717,
+  "ended_early": 0.0
+}

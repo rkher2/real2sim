@@ -17,7 +17,7 @@ unchecked/assumed.
 | **Throughput benchmarks** (MuJoCo CPU, Isaac PhysX GPU) | [BENCHMARKS.md](docs/BENCHMARKS.md) | `benchmarks/`, `slurm/` | book_scan, 25 envs: done |
 | **Articulated: kitchenette drawer** (twin + Isaac asset + 1k-env benchmark vs Isaac's Sektion cabinet) | [ARTICULATED.md](docs/ARTICULATED.md) | `articulated/drawer_twin/`, `articulated/drawer/`, `benchmarks/isaac_drawer_bench.py` | twin validated; Isaac benchmark in progress |
 | **Running on Oscar** (containers, venvs, gotchas) | [OSCAR.md](docs/OSCAR.md) | `slurm/`, `*.sbatch` | |
-| **Grasp-and-lift policies** using these objects (private repo; notes only) | [LIFT_POLICY.md](docs/LIFT_POLICY.md) | – | |
+| **Grasp-and-lift policies** (KUKA + HandUMI, PPO) using these objects | [LIFT_POLICY.md](docs/LIFT_POLICY.md), [lift_policy/README.md](lift_policy/README.md) | `lift_policy/` (our additions + checkpoints; base code in a private repo) | cube, Joy-Con, book trained |
 
 ## Layout
 ```
@@ -26,7 +26,8 @@ variants/<name>/         LOD / texture / collision variants of a scanned object 
 decimated_meshlab5k/     MeshLab quadric-decimated visual meshes (5k faces) + Hausdorff error manifest
 pipelines/photogrammetry COLMAP + OpenMVS scripts per object (pencil, joycon), RUN.md in each
 pipelines/video2mesh/    video → frames → poses → SAM 2 masks → 2DGS → merged mesh (sbatch per stage)
-scans/baseball/          video2mesh reports for the baseball (registration, coverage, seam check)
+scans/baseball/          video2mesh reports for the baseball (registration, coverage, seam check); merge/ = merged mesh + raw .ply
+lift_policy/             KUKA lift task configs, Oscar scripts, final checkpoints, eval.json, videos
 articulated/drawer_twin/ RoboSimStudio drawer twin: builder, scene, clip replay/fit, REPORT.md
 articulated/drawer/      Isaac/PhysX drawer variants (boxes / real_hi / real_lo), photo textures, USD
 tools/                   scan_to_sim, make_variants, box/ball object makers, MuJoCo & Isaac pelting, USD export
@@ -69,7 +70,7 @@ photogrammetry: `pycolmap`, OpenMVS (conda-forge `openmvs`), `pillow-heif`; vide
 `pipelines/video2mesh/env_install.sbatch` (torch, SAM 2, 2DGS); USD building: `usd-core`;
 Isaac: Isaac Lab 2.3.2 / Isaac Sim 5.1 container (drawer), Isaac Lab 3.0-EA / Isaac Sim 6.1 (Nov book-scan runs).
 
-Large files (meshes, textures, images) are stored with Git LFS: `git lfs install` before cloning. Raw photos and
-videos of the objects are not included.
+Large files (meshes, textures, images) are stored with Git LFS: `git lfs install` before cloning. Simulation result videos are included
+(`lift_policy/media/`, `articulated/drawer_twin/run/*.mp4`); raw phone photos and videos of the objects are not.
 
 No license file yet: until one is added, the default is all rights reserved.

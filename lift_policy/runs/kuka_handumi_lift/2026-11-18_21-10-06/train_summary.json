@@ -1,0 +1,9 @@
+{
+  "task": "Lift-Cube-Kuka-HandUMI-v0",
+  "num_envs": 4096,
+  "iterations": 1500,
+  "steps_per_iteration": 24,
+  "seed": 42,
+  "wall_time_s": 1625.7,
+  "teacher": null
+}
